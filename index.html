@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#061b3b">
+  <title>Our Friends Birthday Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand">
+        <div class="cake-logo" aria-hidden="true">🎂</div>
+        <div>
+          <h1>Our Friends</h1>
+          <h2>Birthday Tracker</h2>
+          <p class="tagline">💗 Same Friends • Same Vibes • Forever 💗</p>
+        </div>
+      </div>
+      <p class="hero-note">Good Friends<br>Make Life<br>More Beautiful ♥</p>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="friends-panel panel">
+      <div class="section-heading">
+        <h2>👥 <span id="friend-count">18</span> Friends</h2>
+        <input id="search" class="search" type="search" placeholder="Search a friend…" aria-label="Search friends">
+      </div>
+      <div id="birthday-alert" class="birthday-alert" hidden></div>
+
+      <!-- Each friend has a separate JPEG file. Keep these image files beside index.html. -->
+      <div id="friends-grid" class="friends-grid">
+        <article class="friend-card" data-name="Tirtha" data-dob="2007-12-01"><span class="number">1</span><img class="avatar" src="tirtha.jpeg" alt="Tirtha profile photo"><h3>Tirtha</h3><p class="dob">🗓 01 Dec 2007</p><div class="countdown"></div></article>
+        <article class="friend-card" data-name="Partha" data-dob="2007-12-01"><span class="number">2</span><img class="avatar" src="partha.jpeg" alt="Partha profile photo"><h3>Partha</h3><p class="dob">🗓 01 Dec 2007</p><div class="countdown"></div></article>
+        <article class="friend-card" data-name="Sayan" data-dob="2008-02-04"><span class="number">3</span><img class="avatar" src="sayan.jpeg" alt="Sayan profile photo"><h3>Sayan</h3><p class="dob">🗓 04 Feb 2008</p><div class="countdown"></div></article>
+        <article class="friend-card" data-name="Sumon" data-dob="2008-02-06"><span class="number">4</span><img class="avatar" src="sumon.jpeg" alt="Sumon profile photo"><h3>Sumon</h3><p class="dob">🗓 06 Feb 2008</p><div class="countdown"></div></article>
+        <article class="friend-card" data-name="Amit" data-dob="2003-03-10"><span class="number">5</span><img class="avatar" src="amit.jpeg" alt="Amit profile photo"><h3>Amit</h3><p class="dob">🗓 10 Mar 2003</p><div class="countdown"></div></article>
+        <article class="friend-card" data-name="Sourav" data-dob="2005-04-02"><span class="number">6</span><img class="avatar" src="sourav.jpeg" alt="Sourav profile photo"><h3>Sourav</h3><p class="dob">🗓 02 Apr 2005</p><div class="countdown"></div></article>
+        <article class="friend-card" data-name="Sushanta" data-dob="2008-04-06"><span class="number">7</span><img class="avatar" src="sushanta.jpeg" alt="Sushanta profile photo"><h3>Sushanta</h3><p class="dob">🗓 06 Apr 2008</p><div class="countdown"></div></article>
+        <article class="friend-card" data-name="Rajnath (Apple)" data-dob="2007-04-18"><span class="number">8</span><img class="avatar" src="rajnath.jpeg" alt="Rajnath profile photo"><h3>Rajnath (Apple)</h3><p class="dob">🗓 18 Apr 2007</p><div class="countdown"></div></article>
+        <article class="friend-card" data-name="Shibsankar (Daga)" data-dob="2008-06-11"><span class="number">9</span><img class="avatar" src="shibsankar.jpeg" alt="Shibsankar profile photo"><h3>Shibsankar (Daga)</h3><p class="dob">🗓 11 Jun 2008</p><div class="countdown"></div></article>
+        <article class="friend-card" data-name="Dijen" data-dob="2008-07-02"><span class="number">10</span><img class="avatar" src="dijen.jpeg" alt="Dijen profile photo"><h3>Dijen</h3><p class="dob">🗓 02 Jul 2008</p><div class="countdown"></div></article>
+        <article class="friend-card" data-name="Sagnik (Kola)" data-dob="2008-08-22"><span class="number">11</span><img class="avatar" src="sagnik.jpeg" alt="Sagnik profile photo"><h3>Sagnik (Kola)</h3><p class="dob">🗓 22 Aug 2008</p><div class="countdown"></div></article>
+        <article class="friend-card" data-name="Pritam" data-dob="2007-09-05"><span class="number">12</span><img class="avatar" src="pritam.jpeg" alt="Pritam profile photo"><h3>Pritam</h3><p class="dob">🗓 05 Sep 2007</p><div class="countdown"></div></article>
+        <article class="friend-card" data-name="Surojit" data-dob="2004-09-08"><span class="number">13</span><img class="avatar" src="surojit.jpeg" alt="Surojit profile photo"><h3>Surojit</h3><p class="dob">🗓 08 Sep 2004</p><div class="countdown"></div></article>
+        <article class="friend-card" data-name="Subhankar" data-dob="2007-09-16"><span class="number">14</span><img class="avatar" src="subhankar.jpeg" alt="Subhankar profile photo"><h3>Subhankar</h3><p class="dob">🗓 16 Sep 2007</p><div class="countdown"></div></article>
+        <article class="friend-card" data-name="Sumit" data-dob="2007-10-29"><span class="number">15</span><img class="avatar" src="sumit.jpeg" alt="Sumit profile photo"><h3>Sumit</h3><p class="dob">🗓 29 Oct 2007</p><div class="countdown"></div></article>
+        <article class="friend-card" data-name="Avijit" data-dob="2008-12-10"><span class="number">16</span><img class="avatar" src="avijit.jpeg" alt="Avijit profile photo"><h3>Avijit</h3><p class="dob">🗓 10 Dec 2008</p><div class="countdown"></div></article>
+        <article class="friend-card" data-name="Ayan" data-dob="2007-12-14"><span class="number">17</span><img class="avatar" src="ayan.jpeg" alt="Ayan profile photo"><h3>Ayan</h3><p class="dob">🗓 14 Dec 2007</p><div class="countdown"></div></article>
+        <article class="friend-card" data-name="Sudipta" data-dob="2007-12-17"><span class="number">18</span><img class="avatar" src="sudipta.jpeg" alt="Sudipta profile photo"><h3>Sudipta</h3><p class="dob">🗓 17 Dec 2007</p><div class="countdown"></div></article>
+      </div>
+      <p class="footer-line">💗 <span id="footer-count">18</span> Friends • 🎂 <span id="birthday-count">18</span> Birthdays • Countless Memories</p>
+    </section>
+
+    <aside class="sidebar">
+      <section class="panel admin-panel">
+        <h2>🔐 Admin Login</h2>
+        <p class="small muted">Firebase config যোগ করলে admin login চালু হবে।</p>
+        <form id="login-form">
+          <label for="email">Email ID</label>
+          <input id="email" type="email" autocomplete="username" placeholder="admin@example.com" required>
+          <label for="password">Password</label>
+          <input id="password" type="password" autocomplete="current-password" placeholder="Password" required>
+          <button class="btn primary" type="submit">Login</button>
+          <button class="btn secondary" id="logout-btn" type="button" hidden>Logout</button>
+        </form>
+        <p id="auth-status" class="status" aria-live="polite">Birthday cards কাজ করছে। Online login চালু করতে Firebase config লাগবে।</p>
+      </section>
+
+      <section class="panel food-panel">
+        <h2>🍴 Add Food Record</h2>
+        <p class="small muted">Birthday treat, food outing ও স্মৃতি লিখে রাখো। Firebase না থাকলে record এই browser-এ থাকবে।</p>
+        <form id="food-form">
+          <label for="food-friend">Friend Name</label>
+          <select id="food-friend" required><option value="">Select Friend</option></select>
+          <label for="food-item">Food / Item</label>
+          <input id="food-item" type="text" placeholder="e.g. Cake, Pizza, Biryani…" required maxlength="100">
+          <label for="food-date">Date</label>
+          <input id="food-date" type="date" required>
+          <label for="food-notes">Notes (Optional)</label>
+          <textarea id="food-notes" rows="2" placeholder="Birthday treat, friends with etc." maxlength="300"></textarea>
+          <button class="btn success" type="submit">＋ Add Record</button>
+        </form>
+        <p id="food-status" class="status" aria-live="polite"></p>
+      </section>
+
+      <section class="panel history-panel">
+        <div class="section-heading history-heading">
+          <h2>🕘 Recent Food History</h2>
+          <button id="view-all" class="text-button" type="button">View All →</button>
+        </div>
+        <div id="food-history" class="food-history"><p class="muted small">Loading records…</p></div>
+        <p class="privacy-note">👁 Browser mode: records শুধু এই browser-এ থাকে</p>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="page-footer">Made with 💙 for our 18 friends.</footer>
+
+  <!-- Firebase SDKs. Firebase config না দিলেও birthday tracker চলবে। -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
