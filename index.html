@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <link rel="manifest" href="./manifest.json">
+
+<meta name="theme-color" content="#061b3b">
+
+<link rel="apple-touch-icon" href="./icon-192.png">
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#061b3b">
@@ -21,6 +27,21 @@
       <p class="hero-note">Good Friends<br>Make Life<br>More Beautiful ♥</p>
     </div>
   </header>
+
+
+  <div class="install-container" id="installContainer" hidden>
+    <div class="install-info">
+        <img src="icon-192.png" alt="App Icon">
+        <div>
+            <h3>Our Friends Birthday Tracker</h3>
+            <p>Install our app for quick access!</p>
+        </div>
+    </div>
+
+    <button id="installBtn">
+        📲 Install App
+    </button>
+</div>
 
   <main class="layout">
     <section class="friends-panel panel">

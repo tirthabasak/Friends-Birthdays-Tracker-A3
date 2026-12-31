@@ -33,3 +33,73 @@ input::placeholder,textarea::placeholder{color:#a8bfdc}input:focus,select:focus,
 @media(max-width:1200px){.friends-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.layout{grid-template-columns:minmax(0,2fr) minmax(270px,1fr)}}
 @media(max-width:850px){.hero-inner{min-height:155px;padding:18px 4%}.hero{min-height:155px}.hero-note{display:none}.layout{display:flex;flex-direction:column;padding:10px}.friends-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.panel{padding:12px}.sidebar{display:grid;grid-template-columns:1fr 1fr}.history-panel{grid-column:1/-1}}
 @media(max-width:520px){.brand{gap:10px}.cake-logo{font-size:42px}.brand h1{font-size:29px}.brand h2{font-size:24px}.tagline{font-size:10px}.hero-inner{min-height:138px}.hero{min-height:138px}.friends-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.friend-card{padding:15px 7px 8px}.avatar{width:76px;height:76px;font-size:40px}.friend-card h3{font-size:14px}.dob{font-size:11px}.countdown{font-size:11px;padding:8px 3px}.section-heading{align-items:flex-start;flex-wrap:wrap}.search{width:100%;max-width:none}.sidebar{display:flex}.panel{border-radius:12px}.history-item{grid-template-columns:34px minmax(0,1fr) auto}.history-date{font-size:10px}}
+
+
+
+
+/* PWA INSTALL BAR */
+
+.install-container {
+    max-width: 1000px;
+    margin: 15px auto;
+    padding: 15px;
+    background: linear-gradient(135deg, #172554, #312e81);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    color: white;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.install-container[hidden] {
+    display: none !important;
+}
+
+.install-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.install-info img {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+}
+
+.install-info h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.install-info p {
+    margin: 5px 0 0;
+    font-size: 12px;
+}
+
+#installBtn {
+    background: #facc15;
+    color: #172554;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#installBtn:hover {
+    background: #fde047;
+}
+
+@media(max-width: 500px) {
+    .install-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #installBtn {
+        width: 100%;
+    }
+}

@@ -245,3 +245,65 @@ initFirebase();
 
 
 
+
+
+// SERVICE WORKER REGISTER
+
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+            .then(registration => {
+                console.log("PWA Ready:", registration.scope);
+            })
+            .catch(error => {
+                console.error("PWA Error:", error);
+            });
+    });
+}
+
+
+// INSTALL APP SYSTEM
+
+let deferredPrompt;
+
+const installContainer =
+    document.getElementById("installContainer");
+
+const installBtn =
+    document.getElementById("installBtn");
+
+window.addEventListener("beforeinstallprompt", (event) => {
+
+    event.preventDefault();
+
+    deferredPrompt = event;
+
+    installContainer.hidden = false;
+
+});
+
+installBtn.addEventListener("click", async () => {
+
+    if (!deferredPrompt) return;
+
+    deferredPrompt.prompt();
+
+    const result = await deferredPrompt.userChoice;
+
+    if (result.outcome === "accepted") {
+        console.log("App Installed");
+    }
+
+    deferredPrompt = null;
+
+    installContainer.hidden = true;
+
+});
+
+window.addEventListener("appinstalled", () => {
+
+    installContainer.hidden = true;
+
+    console.log("Installation Complete!");
+
+});
