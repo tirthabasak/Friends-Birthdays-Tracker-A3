@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "Our Friends Birthday Tracker",
+  "short_name": "Birthday Tracker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#061b3b",
+  "theme_color": "#061b3b",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "png"
+    }
+  ]
+}
